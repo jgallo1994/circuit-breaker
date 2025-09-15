@@ -81,7 +81,7 @@ src/
 
 ```bash
 # Clonar el repositorio
-git clone <repository-url>
+git clone git@github.com:jgallo1994/circuit-breaker.git
 cd circuit-breaker
 
 # Instalar dependencias
